@@ -1,4 +1,4 @@
-FROM alpine:3.24
+FROM alpine:3.25
 
 RUN \
 	apk --no-cache add keepalived=2.3.4-r2 bash && \
