@@ -15,7 +15,7 @@ on:
 
 jobs:
   build-scan-push:
-    uses: r0ps3c/gh-shared-workflows/.github/workflows/docker-build-scan-push.yml@ec3ebd8742c17122f8c56814ce85c3cc245d3078 # main
+    uses: r0ps3c/gh-shared-workflows/.github/workflows/docker-build-scan-push.yml@f73986073063a7a7b477dbecb16e0618fe563dd7 # main
     permissions:
       contents: read
       packages: write
